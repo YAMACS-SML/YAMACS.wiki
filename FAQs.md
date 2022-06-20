@@ -24,4 +24,5 @@ Users can force the switch from Python 3.3 (or from the default Python interpret
 * by installing the latter into a different folder (e.g., C:\python37), OR
 * by renaming the default directory (e.g., C:\python33 renamed in C:\python33.backup), OR
 * by changing the correct version directory to the previous default directory name (e.g., C:\python37 renamed in C:\python33). 
+
 After that, users can continue with steps 3 and 4.
