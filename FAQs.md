@@ -10,8 +10,8 @@ The path of the Python interpreter used by YASARA will be printed in YASARA cons
 2. Make sure that the Python interpreter version used by YASASA **is greater or equal to 3.7**.
 To check the interpreter version, the user can run the following command in a terminal window:
 `c:\python33\python -v`.
-If the python version is greater or equal to 3.7, the user can continue with steps 3 and 4. 
-If the python version is lower than 3.7, the user must switch to Python 3.7 (see **How to force version switch** paragraph below).
+If Python version is greater or equal to 3.7, the user can continue with steps 3 and 4. 
+If Python version is lower than 3.7, the user must switch to Python 3.7 (see **How to force version switch** paragraph below).
 3. Go to python path (e.g., C:\python33\) by using CMD (Windows) or a shell window (Linux)
 4. Run the following command to install the missing package:
 `python -m pip install numpy`.
